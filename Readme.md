@@ -8,7 +8,7 @@
 
 <div align="center">
 
-![GitHub Achievements Overview](https://user-images.githubusercontent.com/76253089/207732664-ad09ce9a-d336-4078-83e2-937c8b644ebe.png)
+![GitHub Achievements Overview](https://user-images.githubusercontent.com/76253089/207732664-ad09ce9a-d336-4078-83e2.-937c8b644ebe.png)
 
 </div>
 
